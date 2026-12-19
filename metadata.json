@@ -1,0 +1,6 @@
+{
+  "name": "UE5.5 Text3D Forge",
+  "description": "Unreal Engine 5.5.4 Text3D, C++, Blueprint, and Python automation studio with a live 3D preview viewport and Remote Control bridge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
